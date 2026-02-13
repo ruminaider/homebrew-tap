@@ -6,11 +6,12 @@ Homebrew formulae for [clew](https://github.com/ruminaider/clew) tools.
 
 ```bash
 brew tap ruminaider/tap
-brew install clewdex
+brew install clew
 ```
 
 ## Available formulae
 
 | Formula | Description |
 |---------|-------------|
-| `clewdex` | Semantic code search with hybrid retrieval and MCP integration |
+| `clew` | Semantic code search with hybrid retrieval and MCP integration |
+| `clewdex` | Alias — same as `clew` |
